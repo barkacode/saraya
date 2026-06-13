@@ -131,7 +131,7 @@ export const dishes = [
   {
     name: "Couscous Poulpe",
     description: "Semoule, poulpe frais, légumes, sauce épicée",
-    price: 17.00,
+    price: 19.00,
     image: "Recipes/Couscous_Poulpe.jpeg",
     imagePosition: "center",
     best_seller: true,
