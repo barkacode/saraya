@@ -2,7 +2,7 @@ export const dishes = [
   {
     name: "Brik Thon",
     description: "Feuille croustillante, thon, œuf, persil",
-    price: 4.50,
+    price: 5.00,
     image: "Recipes/Brick_Thon.jpeg",
     imagePosition: "center",
     best_seller: false,
@@ -104,7 +104,7 @@ export const dishes = [
   {
     name: "Couscous Poulet",
     description: "Semoule fine, poulet mijoté, légumes, pois chiches",
-    price: 15.00,
+    price: 15.50,
     image: "Recipes/Couscous_Poulet.jpeg",
     imagePosition: "center",
     best_seller: false,
@@ -113,7 +113,7 @@ export const dishes = [
   {
     name: "Couscous Poisson",
     description: "Semoule, poisson frais, légumes, bouillon parfumé",
-    price: 16.50,
+    price: 17.50,
     image: "Recipes/Couscous_Poisson_2.jpeg",
     imagePosition: "center",
     best_seller: false,
@@ -122,7 +122,7 @@ export const dishes = [
   {
     name: "Couscous Agneau",
     description: "Semoule, agneau fondant, légumes, sauce épicée",
-    price: 17.00,
+    price: 17.50,
     image: "Recipes/Couscous_Agneau.jpeg",
     imagePosition: "center",
     best_seller: false,
@@ -131,10 +131,19 @@ export const dishes = [
   {
     name: "Couscous Poulpe",
     description: "Semoule, poulpe frais, légumes, sauce épicée",
-    price: 19.00,
+    price: 19.50,
     image: "Recipes/Couscous_Poulpe.jpeg",
     imagePosition: "center",
     best_seller: true,
+    category: "Couscous",
+  },
+  {
+    name: "Couscous Royal",
+    description: "Semoule accompagnée de trois viandes (poulet, merguez, agneau), légumes et sa sauce épicée",
+    price: 22.00,
+    image: "Recipes/Couscous_Royal.jpeg",
+    imagePosition: "center",
+    best_seller: false,
     category: "Couscous",
   },
 
@@ -142,7 +151,7 @@ export const dishes = [
   {
     name: "Pâtes au poulet",
     description: "Pâtes, poulet mijoté, sauce épicée tunisienne",
-    price: 14.00,
+    price: 15.00,
     image: "",
     imagePosition: "center",
     best_seller: false,
@@ -151,7 +160,7 @@ export const dishes = [
   {
     name: "Pâtes au poisson",
     description: "Pâtes, poisson frais, sauce maison",
-    price: 15.50,
+    price: 17.00,
     image: "Recipes/Pate_Poisson.jpeg",
     imagePosition: "center",
     best_seller: false,
@@ -160,7 +169,7 @@ export const dishes = [
   {
     name: "Pâtes à l'agneau",
     description: "Pâtes, agneau fondant, épices orientales",
-    price: 16.50,
+    price: 17.00,
     image: "Recipes/Pates_Agneau.jpeg",
     imagePosition: "center",
     best_seller: true,
@@ -169,7 +178,7 @@ export const dishes = [
   {
     name: "Spaghettis fruits de mer",
     description: "Spaghettis, fruits de mer, sauce tomate épicée",
-    price: 17.50,
+    price: 19.00,
     image: "Recipes/Pates_Fruits_De_Mer.jpeg",
     imagePosition: "center",
     best_seller: false,
@@ -198,7 +207,7 @@ export const dishes = [
   {
     name: "Côtelettes grillées",
     description: "Côtelettes d'agneau grillées, épices maison",
-    price: 16.50,
+    price: 17.50,
     image: "Recipes/Cotelettes_Grillee.jpeg",
     imagePosition: "center",
     best_seller: false,
@@ -207,7 +216,7 @@ export const dishes = [
   {
     name: "Grillade mixtes Saraya",
     description: "Assortiment de viandes grillées, spécialité de la maison",
-    price: 18.00,
+    price: 19.00,
     image: "Recipes/Grillade_Mixte.jpeg",
     imagePosition: "center",
     best_seller: false,
@@ -218,7 +227,7 @@ export const dishes = [
   {
     name: "Kafteji traditionnel",
     description: "Poêlée de légumes frits, pommes de terre, courgettes, œufs, épices tunisiennes",
-    price: 11.00,
+    price: 13.00,
     image: "Recipes/Kefjtaji.jpeg",
     imagePosition: "center",
     best_seller: false,
@@ -227,7 +236,7 @@ export const dishes = [
   {
     name: "Assiette tunisienne",
     description: "Assortiment de spécialités tunisiennes",
-    price: 11.00,
+    price: 12.50,
     image: "Recipes/Salades_Tunisienne.jpeg",
     imagePosition: "center",
     best_seller: false,
@@ -236,7 +245,7 @@ export const dishes = [
   {
     name: "Kafteji merguez",
     description: "Kafteji aux merguez grillées, épices tunisiennes",
-    price: 12.50,
+    price: 15.00,
     image: "Recipes/Keftaji_Foie.jpeg",
     imagePosition: "center",
     best_seller: false,
@@ -245,7 +254,7 @@ export const dishes = [
   {
     name: "Kafteji escalope",
     description: "Kafteji à l'escalope de poulet grillée",
-    price: 12.50,
+    price: 15.00,
     image: "",
     imagePosition: "center",
     best_seller: false,
@@ -254,7 +263,7 @@ export const dishes = [
   {
     name: "Kafteji foie",
     description: "Kafteji au foie sauté, ail, persil, épices orientales",
-    price: 13.00,
+    price: 15.50,
     image: "Recipes/Keftaji_Foie.jpeg",
     imagePosition: "center",
     best_seller: false,
@@ -265,7 +274,7 @@ export const dishes = [
   {
     name: "Dorade grillée",
     description: "Dorade entière grillée, citron, huile d'olive",
-    price: 16.50,
+    price: 18.50,
     image: "Recipes/Daurade_Grillee.jpeg",
     imagePosition: "10% 70%",
     best_seller: true,
@@ -274,7 +283,7 @@ export const dishes = [
   {
     name: "Bar grillé",
     description: "Bar entier grillé, citron, herbes fraîches",
-    price: 16.50,
+    price: 18.50,
     image: "Recipes/Bar_Grillee.jpeg",
     imagePosition: "center",
     best_seller: false,
@@ -283,7 +292,7 @@ export const dishes = [
   {
     name: "Rouget grillé",
     description: "Rougets grillés, huile d'olive, épices",
-    price: 17.00,
+    price: 19.00,
     image: "",
     imagePosition: "center",
     best_seller: false,
@@ -292,7 +301,7 @@ export const dishes = [
   {
     name: "Sardines grillées",
     description: "Sardines fraîches grillées, citron, persil",
-    price: 15.00,
+    price: 15.50,
     image: "",
     imagePosition: "center",
     best_seller: false,
@@ -312,7 +321,7 @@ export const dishes = [
   {
     name: "Loubia à l'agneau",
     description: "Haricots blancs mijotés à l'agneau, épices tunisiennes",
-    price: 15.50,
+    price: 17.00,
     image: "Recipes/Loubia.jpeg",
     imagePosition: "center",
     best_seller: false,
@@ -321,7 +330,7 @@ export const dishes = [
   {
     name: "Jelbéna à l'agneau",
     description: "Petits pois mijotés à l'agneau, épices maison",
-    price: 15.50,
+    price: 17.00,
     image: "",
     imagePosition: "center",
     best_seller: false,
@@ -329,8 +338,8 @@ export const dishes = [
   },
   {
     name: "Mloukhiya",
-    description: "Sauce de corète, viande mijotée, riz",
-    price: 15.50,
+    description: "Sauce de corète avec une douce viande mijotée",
+    price: 17.00,
     image: "Recipes/Mloukhiya.jpeg",
     imagePosition: "center",
     best_seller: false,
@@ -339,7 +348,7 @@ export const dishes = [
   {
     name: "Riz Djerbien",
     description: "Riz parfumé, poulet, légumes, épices",
-    price: 15.00,
+    price: 17.00,
     image: "Recipes/Riz_djerbien.jpeg",
     imagePosition: "center",
     best_seller: false,
@@ -348,7 +357,7 @@ export const dishes = [
   {
     name: "Demie tête de mouton",
     description: "Tête de mouton mijotée, épices orientales",
-    price: 15.00,
+    price: 17.50,
     image: "",
     imagePosition: "center",
     best_seller: false,
@@ -359,8 +368,8 @@ export const dishes = [
   {
     name: "Lablabi Thon",
     description: "Soupe de pois chiches, thon, ail, cumin, huile d'olive",
-    price: 10.00,
-    image: "",
+    price: 12.00,
+    image: "Recipes/Lablebi_Thon.jpeg",
     imagePosition: "center",
     best_seller: false,
     category: "Lablabi",
@@ -368,7 +377,7 @@ export const dishes = [
   {
     name: "Lablabi Hergma",
     description: "Soupe de pois chiches, pied de veau, ail, épices",
-    price: 10.50,
+    price: 13.00,
     image: "",
     imagePosition: "center",
     best_seller: false,
@@ -379,22 +388,13 @@ export const dishes = [
   {
     name: "Ojja Merguez",
     description: "Sauce tomate épicée, œufs, merguez grillées",
-    price: 12.00,
+    price: 13.50,
     image: "Recipes/Ojja_Merguez.jpeg",
     imagePosition: "center",
     best_seller: false,
     category: "Ojjas",
   },
   {
-    name: "Ojja Crevettes",
-    description: "Sauce tomate, crevettes, œufs, épices",
-    price: 13.00,
-    image: "",
-    imagePosition: "center",
-    best_seller: false,
-    category: "Ojjas",
-  },
-   {
     name: "Ojja Fruits de mer",
     description: "Sauce tomate, crevettes, moules, calamar, piments, oignons, œufs, épices",
     price: 15.00,
@@ -408,7 +408,7 @@ export const dishes = [
   {
     name: "Kafteji (sandwich)",
     description: "Sandwich kafteji, légumes frits, épices tunisiennes",
-    price: 9.50,
+    price: 10.50,
     image: "Recipes/Sandwich_Keftaji.jpeg",
     imagePosition: "center",
     best_seller: false,
@@ -417,7 +417,7 @@ export const dishes = [
   {
     name: "Tunisien",
     description: "Sandwich traditionnel, thon, œuf, olives, crudités, sauce maison",
-    price: 9.50,
+    price: 11.00,
     image: "Recipes/Sandwich_Tunisien.jpeg",
     imagePosition: "center",
     best_seller: false,
@@ -426,7 +426,7 @@ export const dishes = [
   {
     name: "Merguez (sandwich)",
     description: "Merguez grillées, légumes croquants, épices douces",
-    price: 11.00,
+    price: 12.50,
     image: "Recipes/Sandwich_Merguez.jpeg",
     imagePosition: "center",
     best_seller: false,
@@ -435,7 +435,7 @@ export const dishes = [
   {
     name: "Lablabi (sandwich)",
     description: "Sandwich lablabi, pois chiches, épices maison",
-    price: 8.50,
+    price: 10.00,
     image: "",
     imagePosition: "center",
     best_seller: false,
@@ -444,7 +444,7 @@ export const dishes = [
   {
     name: "Escalope (sandwich)",
     description: "Escalope de poulet grillée, salade fraîche, sauce légère",
-    price: 11.00,
+    price: 12.50,
     image: "",
     imagePosition: "center",
     best_seller: false,
@@ -453,7 +453,7 @@ export const dishes = [
   {
     name: "Foie (sandwich)",
     description: "Foie sauté, ail, persil, épices orientales",
-    price: 11.00,
+    price: 12.50,
     image: "Recipes/Sandwich_Foie.jpeg",
     imagePosition: "center",
     best_seller: false,
@@ -482,8 +482,26 @@ export const dishes = [
   {
     name: "Tiramisu",
     description: "Crème mascarpone, biscuit imbibé café, cacao",
-    price: 4.50,
+    price: 5.00,
     image: "Recipes/Dessert_2.jpeg",
+    imagePosition: "center",
+    best_seller: false,
+    category: "Desserts",
+  },
+  {
+    name: "Panna cotta",
+    description: "Dessert crémeux, crème fraiche, sucre, vanille",
+    price: 5.50,
+    image: "",
+    imagePosition: "center",
+    best_seller: false,
+    category: "Desserts",
+  },
+  {
+    name: "Crème brulée",
+    description: "Crème vanille (crème fraîche, jaunes d'œufs, sucre, gousse de vanille), sucre caramélisé.",
+    price: 5.00,
+    image: "",
     imagePosition: "center",
     best_seller: false,
     category: "Desserts",
