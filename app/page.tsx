@@ -4,7 +4,7 @@ import About from "@/components/About";
 import Navbar from "./components/navbar";
 import Contact from "@/components/contact";
 import RamadanMenu from "@/components/Ramadan/RamadanMenu";
-import Events from "@/components/Events";
+// import Events from "@/components/Events"; // Section Événements retirée à la demande du client
 import RamadanBubble from "@/components/Ramadan/RamadanBubble";
 import AidPopup from "@/components/Aid/AidPopup";
 
@@ -22,7 +22,9 @@ export default function Page() {
       <MenuHighlight />
       {isRamadan && <div id="iftar"><RamadanMenu /></div>}
       {isRamadan && <RamadanBubble />}
+      {/* Section Événements retirée à la demande du client — à réactiver si besoin
       <div id="evenements"><Events /></div>
+      */}
       <div id="contact"><Contact /></div>
     </div>
   );

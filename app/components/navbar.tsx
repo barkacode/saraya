@@ -21,7 +21,7 @@ export default function Navbar({ ramadan }: NavbarProps) {
   const navLinks = [
     { name: "Accueil",    href: "/" },
     { name: "La carte",   href: "/menu" },
-    { name: "Événements", href: "/#evenements" },
+    // { name: "Événements", href: "/#evenements" }, // Retiré à la demande du client
     ...(isRamadan ? [{ name: "Iftar",href: "/#iftar" },] : []),
     { name: "Contact",    href: "/#contact" },
   ];

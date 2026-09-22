@@ -15,7 +15,9 @@ export const metadata: Metadata = {
     template: "%s | Saraya Restaurant Tunisien",
   },
   description:
-    "Restaurant Saraya à Choisy-le-Roi (94600) — Cuisine tunisienne authentique, couscous, grillades, spécialités du chef. Réservation pour anniversaires, fiançailles, séminaires. Orchestre live vendredi & samedi soir.",
+    // Version avec événements — à restaurer si le client revient sur sa décision :
+    // "Restaurant Saraya à Choisy-le-Roi (94600) — Cuisine tunisienne authentique, couscous, grillades, spécialités du chef. Réservation pour anniversaires, fiançailles, séminaires. Orchestre live vendredi & samedi soir.",
+    "Restaurant Saraya à Choisy-le-Roi (94600) — Cuisine tunisienne authentique, couscous, grillades, spécialités du chef.",
 
   keywords: [
     "restaurant tunisien Choisy-le-Roi",
@@ -23,15 +25,15 @@ export const metadata: Metadata = {
     "Saraya restaurant",
     "couscous Choisy-le-Roi",
     "restaurant oriental 94600",
-    "soirée orchestre restaurant",
-    "séminaire anniversaire fiançailles Choisy",
+    // "soirée orchestre restaurant",
+    // "séminaire anniversaire fiançailles Choisy",
     "réservation groupe restaurant tunisien",
     "cuisine tunisienne authentique",
     "lablabi ojja brik Choisy",
     "restaurant tunisien",
-    "soirée musicale Choisy-le-Roi",
-    "restaurant pour événements privés Choisy",
-    "restaurant avec orchestre live Val-de-Marne",
+    // "soirée musicale Choisy-le-Roi",
+    // "restaurant pour événements privés Choisy",
+    // "restaurant avec orchestre live Val-de-Marne",
   ],
 
   metadataBase: new URL("https://www.restaurant-saraya.fr"),
@@ -46,7 +48,9 @@ export const metadata: Metadata = {
     siteName: "Saraya Restaurant",
     title: "Saraya — Restaurant Tunisien à Choisy-le-Roi",
     description:
-      "Cuisine tunisienne authentique au cœur de Choisy-le-Roi. Couscous, grillades, spécialités maison. Orchestre live vendredi & samedi. Réservation groupes & événements.",
+      // Version avec événements — à restaurer si le client revient sur sa décision :
+      // "Cuisine tunisienne authentique au cœur de Choisy-le-Roi. Couscous, grillades, spécialités maison. Orchestre live vendredi & samedi. Réservation groupes & événements.",
+      "Cuisine tunisienne authentique au cœur de Choisy-le-Roi. Couscous, grillades, spécialités maison.",
     images: [
       {
         url: "/Image_Avant.jpeg",
@@ -61,7 +65,9 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Saraya Restaurant Tunisien à Choisy-le-Roi",
     description:
-      "Cuisine tunisienne authentique. Orchestre live vendredi & samedi. Réservation groupes & événements.",
+      // Version avec événements — à restaurer si le client revient sur sa décision :
+      // "Cuisine tunisienne authentique. Orchestre live vendredi & samedi. Réservation groupes & événements.",
+      "Cuisine tunisienne authentique au cœur de Choisy-le-Roi. Couscous, grillades, spécialités maison.",
     images: ["/Image_Avant.jpeg"],
   },
 
@@ -100,7 +106,9 @@ const jsonLd = {
       "name": "Saraya",
       "alternateName": "Restaurant Saraya",
       "description":
-        "Restaurant tunisien authentique à Choisy-le-Roi. Couscous, grillades, spécialités maison, lablabi, ojja. Orchestre live chaque vendredi et samedi soir au premier étage. Réservations pour événements privés : fiançailles, anniversaires, séminaires, mariages.",
+        // Version avec événements — à restaurer si le client revient sur sa décision :
+        // "Restaurant tunisien authentique à Choisy-le-Roi. Couscous, grillades, spécialités maison, lablabi, ojja. Orchestre live chaque vendredi et samedi soir au premier étage. Réservations pour événements privés : fiançailles, anniversaires, séminaires, mariages.",
+        "Restaurant tunisien authentique à Choisy-le-Roi. Couscous, grillades, spécialités maison, lablabi, ojja.",
       "url": "https://www.restaurant-saraya.fr",
       "telephone": "+33 1 89 34 39 95",
       "email": "saraya.restaurant.contact@gmail.com",
@@ -133,6 +141,7 @@ const jsonLd = {
           "closes": "00:30",
         },
       ],
+      /* Événements retirés à la demande du client — à réactiver si besoin
       "event": [
         {
           "@type": "Event",
@@ -187,14 +196,15 @@ const jsonLd = {
           },
         },
       ],
+      */
 
       "amenityFeature": [
         { "@type": "LocationFeatureSpecification", "name": "Salle privatisable", "value": true },
-        { "@type": "LocationFeatureSpecification", "name": "Orchestre live", "value": true },
+        // { "@type": "LocationFeatureSpecification", "name": "Orchestre live", "value": true },
         { "@type": "LocationFeatureSpecification", "name": "Réservation groupes", "value": true },
-        { "@type": "LocationFeatureSpecification", "name": "Soirée fiançailles", "value": true },
-        { "@type": "LocationFeatureSpecification", "name": "Soirée anniversaire", "value": true },
-        { "@type": "LocationFeatureSpecification", "name": "Séminaire", "value": true },
+        // { "@type": "LocationFeatureSpecification", "name": "Soirée fiançailles", "value": true },
+        // { "@type": "LocationFeatureSpecification", "name": "Soirée anniversaire", "value": true },
+        // { "@type": "LocationFeatureSpecification", "name": "Séminaire", "value": true },
       ],
 
       "sameAs": [
