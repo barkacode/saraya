@@ -409,17 +409,10 @@ export default function MenuPage() {
                 Cuisine Tunisienne
               </span>
             </div>
-            <h1
-              className="font-light text-[#f5f0e8] leading-[1.05] mb-1"
-              style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(3rem, 8vw, 6rem)" }}
-            >
-              Notre
-            </h1>
-            <h1
-              className="font-bold italic text-[#c9a84c] leading-[1.05]"
-              style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(3rem, 8vw, 6rem)" }}
-            >
-              Carte
+            {/* Un seul <h1> pour Google (« Notre Carte »), affiché sur deux lignes */}
+            <h1 style={{ fontFamily: "'Playfair Display', serif", fontSize: "clamp(3rem, 8vw, 6rem)" }}>
+              <span className="block font-light text-[#f5f0e8] leading-[1.05] mb-1">Notre</span>{" "}
+              <span className="block font-bold italic text-[#c9a84c] leading-[1.05]">Carte</span>
             </h1>
           </div>
         </div>

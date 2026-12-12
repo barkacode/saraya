@@ -11,8 +11,8 @@ const lato = Lato({ subsets: ["latin"], weight: ["300", "400"], variable: "--fon
 
 export const metadata: Metadata = {
   title: {
-    default: "Saraya — Restaurant Tunisien à Choisy-le-Roi",
-    template: "%s | Saraya Restaurant Tunisien",
+    default: "Saraya Restaurant",
+    template: "%s | Saraya",
   },
   description:
     // Version avec événements — à restaurer si le client revient sur sa décision :

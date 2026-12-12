@@ -109,14 +109,14 @@ export default function Header() {
               </span>
             </div>
 
-            {/* Titre */}
-            <h1 className="h-title-1 leading-[1.05] tracking-[-0.02em] font-normal text-[#f5f0e8] mb-[0.05em]"
-              style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: "clamp(2.4rem, 8vw, 5rem)" }}>
-              Bienvenue
-            </h1>
-            <h1 className="h-title-2 leading-[1.05] tracking-[-0.02em] font-bold italic text-[#c9a84c] mb-6 sm:mb-8"
-              style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: "clamp(2.4rem, 8vw, 5rem)" }}>
-              chez Saraya
+            {/* Titre : un seul <h1> pour Google (« Bienvenue chez Saraya »), deux lignes animées à l'écran */}
+            <h1 style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: "clamp(2.4rem, 8vw, 5rem)" }}>
+              <span className="h-title-1 block leading-[1.05] tracking-[-0.02em] font-normal text-[#f5f0e8] mb-[0.05em]">
+                Bienvenue
+              </span>{" "}
+              <span className="h-title-2 block leading-[1.05] tracking-[-0.02em] font-bold italic text-[#c9a84c] mb-6 sm:mb-8">
+                chez Saraya
+              </span>
             </h1>
 
             {/* Ligne */}

@@ -1,0 +1,9 @@
+/* Le sapin prend la couleur du texte (currentColor) : or dans la navbar, etc. */
+.sapin {
+  display: inline-block;
+  flex-shrink: 0;
+  aspect-ratio: 921 / 1280;
+  background-color: currentColor;
+  -webkit-mask: url("/Fetes/sapin.svg") center / contain no-repeat;
+  mask: url("/Fetes/sapin.svg") center / contain no-repeat;
+}
