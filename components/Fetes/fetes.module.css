@@ -254,18 +254,20 @@
 .section .titre { font-size: clamp(2.6rem, 6vw, 4rem); }
 .section .accroche { max-width: 52ch; font-size: 1rem; }
 .sapinSection { display: block; width: 52px; margin: 0 auto 18px; color: var(--or); }
+/* Grand écran : deux grands sapins dans les coins bas de la section (affichés à partir de 1380 px) */
 .sapinCoinG, .sapinCoinD { display: none; position: absolute; bottom: 0; width: 150px; color: var(--or); opacity: 0.9; }
 .sapinCoinG { left: 2%; }
 .sapinCoinD { right: 2%; transform: scaleX(-1); }
-.feuSectionG, .feuSectionD { display: none; }
-@media (min-width: 900px) {
-  .feuSectionG, .feuSectionD { display: block; }
-  .feuSectionG { left: 4%; top: -24px; width: 120px; }
-  .feuSectionD { right: 6%; top: 20px; width: 90px; }
-}
+/* Petits écrans : feux plus petits, entièrement dans la marge au-dessus du titre (leur bas s'arrête
+   avant le début du texte) pour ne jamais passer derrière « Soirée du Nouvel An ». */
+.feuSectionG { left: 0; top: -82px; width: 64px; }
+.feuSectionD { right: 0; top: -56px; width: 48px; }
 @media (min-width: 1380px) {
   .sapinCoinG, .sapinCoinD { display: block; }
-  .sapinSection { display: none; }
+}
+@media (min-width: 900px) {
+  .feuSectionG { left: 4%; top: -24px; width: 120px; }
+  .feuSectionD { right: 6%; top: 20px; width: 90px; }
 }
 
 .cartes { display: grid; gap: 24px; margin-top: 44px; }

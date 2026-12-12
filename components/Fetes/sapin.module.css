@@ -1,5 +1,9 @@
-/* Le sapin prend la couleur du texte (currentColor) : or dans la navbar, etc. */
-.sapin {
+/* Le sapin prend la couleur du texte (currentColor) : or dans la navbar, etc.
+   :where() donne une priorité nulle à cette règle de base : les classes passées au composant
+   (ex. « display: none » sur mobile) l'emportent toujours, quel que soit l'ordre dans lequel
+   le navigateur charge les fichiers CSS. Sans ça, en production, l'ordre change et
+   « inline-block » écrasait le « none » des grands sapins sur mobile. */
+:where(.sapin) {
   display: inline-block;
   flex-shrink: 0;
   aspect-ratio: 921 / 1280;
